@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-28T20:58:19Z",
+    "generated_at": "2026-11-29T02:09:47Z",
     "fixture": false,
     "schema_version": 1,
     "source_status": {
@@ -16,18 +16,18 @@
     }
   },
   "network": {
-    "slot": 475096360,
-    "block_height": 453108773,
+    "slot": 475183988,
+    "block_height": 453196367,
     "epoch": 1099,
-    "epoch_progress_pct": 76.00925925925925,
-    "avg_tps_12m": 1654.3625,
-    "median_tps_12m": 1476.6666666666667,
-    "avg_slot_ms_12m": 214.14419107232376,
-    "active_validators": 655,
-    "delinquent_validators": 10,
-    "delinquent_pct": 1.5037593984962405,
-    "active_stake_sol": 423439966.82261,
-    "top10_stake_pct": 24.94785025256018,
+    "epoch_progress_pct": 96.29351851851852,
+    "avg_tps_12m": 1569.8875,
+    "median_tps_12m": 1523.925,
+    "avg_slot_ms_12m": 212.3562149626902,
+    "active_validators": 654,
+    "delinquent_validators": 11,
+    "delinquent_pct": 1.6541353383458646,
+    "active_stake_sol": 423429313.5163575,
+    "top10_stake_pct": 24.94847793014555,
     "top_validators": [
       {
         "identity": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
@@ -80,13 +80,13 @@
         "commission_pct": 5
       }
     ],
-    "circulating_supply_sol": 592430336.7791066,
-    "total_supply_sol": 638346263.9076805,
+    "circulating_supply_sol": 592430253.8740699,
+    "total_supply_sol": 638346182.1346053,
     "inflation_rate_pct": 3.536574492807358
   },
   "economics": {
-    "sol_price_usd": 70.43,
-    "sol_24h_change_pct": -2.150559042668715,
+    "sol_price_usd": 70.59,
+    "sol_24h_change_pct": -2.1468384707491834,
     "sol_market_cap_usd": 41629168803.52682
   },
   "growth": {
