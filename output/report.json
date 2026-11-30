@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T01:57:32Z",
+    "generated_at": "2026-11-30T11:43:22Z",
     "fixture": false,
     "schema_version": 1,
     "source_status": {
@@ -16,78 +16,78 @@
     }
   },
   "network": {
-    "slot": 475585072,
-    "block_height": 453597343,
-    "epoch": 1100,
-    "epoch_progress_pct": 89.13703703703703,
-    "avg_tps_12m": 1612.101388888889,
-    "median_tps_12m": 1607.6666666666665,
-    "avg_slot_ms_12m": 213.80491029075873,
-    "active_validators": 652,
-    "delinquent_validators": 18,
-    "delinquent_pct": 2.6865671641791047,
-    "active_stake_sol": 423985377.8760529,
-    "top10_stake_pct": 24.93048301207992,
+    "slot": 475749355,
+    "block_height": 453761559,
+    "epoch": 1101,
+    "epoch_progress_pct": 27.16550925925926,
+    "avg_tps_12m": 1271.2486111111111,
+    "median_tps_12m": 1220.1583333333333,
+    "avg_slot_ms_12m": 214.4531343317228,
+    "active_validators": 646,
+    "delinquent_validators": 27,
+    "delinquent_pct": 4.011887072808321,
+    "active_stake_sol": 422546411.0354039,
+    "top10_stake_pct": 25.17483859201994,
     "top_validators": [
       {
         "identity": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
-        "stake_sol": 16823496.212580193,
+        "stake_sol": 17113554.669324715,
         "commission_pct": 0
       },
       {
         "identity": "Fd7btgySsrjuo25CJCj7oE7VPMyezDhnx7pZkj2v69Nk",
-        "stake_sol": 15950855.625626763,
+        "stake_sol": 15968004.661707228,
         "commission_pct": 7
       },
       {
         "identity": "DRpbCBMxVnDK7maPM5tGv6MvB3v1sRMC86PZ8okm21hy",
-        "stake_sol": 12438404.183892256,
+        "stake_sol": 12444055.316553598,
         "commission_pct": 0
       },
       {
         "identity": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
-        "stake_sol": 10241092.459315203,
+        "stake_sol": 10242632.430588616,
         "commission_pct": 0
       },
       {
         "identity": "7jtWrBuj9k2E5RnoHGWSBosBwqwjZMvEnhe9qGLJdhT4",
-        "stake_sol": 9932549.509245709,
+        "stake_sol": 9942747.511212291,
         "commission_pct": 10
       },
       {
         "identity": "JUPiTERkf97eKN222JwY7bkpWuJnwqKtT44fsbJfhkr",
-        "stake_sol": 9634648.535869112,
+        "stake_sol": 9665748.369219571,
         "commission_pct": 5
       },
       {
         "identity": "C8Bey3LKVJHVqN6xPTeW8WJfUgFQAeGNBpT4Rp99JP1k",
-        "stake_sol": 9309263.029952332,
+        "stake_sol": 9227821.470408034,
         "commission_pct": 7
       },
       {
         "identity": "EvnRmnMrd69kFdbLMxWkTn1icZ7DCceRhvmb2SJXqDo4",
-        "stake_sol": 8050097.71548508,
+        "stake_sol": 8053541.744826471,
         "commission_pct": 7
       },
       {
         "identity": "Awes4Tr6TX8JDzEhCZY2QVNimT6iD1zWHzf1vNyGvpLM",
-        "stake_sol": 6973944.565353317,
+        "stake_sol": 6974930.891752151,
         "commission_pct": 0
       },
       {
         "identity": "9eGrDohdNTAo61DRHyfMuqKWXqYnA3i254Wiszxe8FoY",
-        "stake_sol": 6347250.767772277,
+        "stake_sol": 6742339.888943377,
         "commission_pct": 5
       }
     ],
-    "circulating_supply_sol": 592485280.5573523,
-    "total_supply_sol": 638407035.556967,
-    "inflation_rate_pct": 3.535001201309477
+    "circulating_supply_sol": 592540588.5714341,
+    "total_supply_sol": 638468120.9342893,
+    "inflation_rate_pct": 3.5334286097109304
   },
   "economics": {
-    "sol_price_usd": 71.39,
-    "sol_24h_change_pct": 1.4814384126252176,
-    "sol_market_cap_usd": 42303729230.22593
+    "sol_price_usd": 71.32,
+    "sol_24h_change_pct": 1.4414338292598543,
+    "sol_market_cap_usd": 42254679466.614006
   },
   "growth": {
     "tokenized_assets_note": "Tokenized equities volume is intentionally left source-pluggable; no reliable keyless canonical endpoint is assumed.",
@@ -172,5 +172,12 @@
       }
     ]
   },
-  "anomalies": []
+  "anomalies": [
+    {
+      "level": "warn",
+      "metric": "avg_tps_12m",
+      "message": "TPS is below configured floor",
+      "value": 1271.2486111111111
+    }
+  ]
 }\n
