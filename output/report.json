@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-03T18:51:35Z",
+    "generated_at": "2026-12-04T09:56:57Z",
     "fixture": false,
     "schema_version": 1,
     "source_status": {
@@ -16,18 +16,18 @@
     }
   },
   "network": {
-    "slot": 477078004,
-    "block_height": 455088894,
+    "slot": 477331413,
+    "block_height": 455342091,
     "epoch": 1104,
-    "epoch_progress_pct": 34.72314814814815,
-    "avg_tps_12m": 2350.798611111111,
-    "median_tps_12m": 2416.366666666667,
-    "avg_slot_ms_12m": 214.78643631961177,
+    "epoch_progress_pct": 93.38263888888889,
+    "avg_tps_12m": 1167.4583333333333,
+    "median_tps_12m": 1124.2416666666668,
+    "avg_slot_ms_12m": 214.04516809628436,
     "active_validators": 639,
     "delinquent_validators": 34,
     "delinquent_pct": 5.052005943536404,
-    "active_stake_sol": 421960764.5179119,
-    "top10_stake_pct": 24.963564059284085,
+    "active_stake_sol": 422213032.3953186,
+    "top10_stake_pct": 24.94864859046965,
     "top_validators": [
       {
         "identity": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
@@ -80,14 +80,14 @@
         "commission_pct": 5
       }
     ],
-    "circulating_supply_sol": 592946059.2287372,
-    "total_supply_sol": 638650033.6430411,
+    "circulating_supply_sol": 592947288.9825848,
+    "total_supply_sol": 638649763.7412082,
     "inflation_rate_pct": 3.528715031198405
   },
   "economics": {
-    "sol_price_usd": 67.17,
-    "sol_24h_change_pct": -6.574177375575245,
-    "sol_market_cap_usd": 39830679411.49542
+    "sol_price_usd": 66.54,
+    "sol_24h_change_pct": 2.6523623097456497,
+    "sol_market_cap_usd": 39447808371.09018
   },
   "growth": {
     "tokenized_assets_note": "Tokenized equities volume is intentionally left source-pluggable; no reliable keyless canonical endpoint is assumed.",
@@ -122,6 +122,12 @@
       }
     ],
     "recent_simd_commits": [
+      {
+        "sha": "1974773f",
+        "date": "2026-12-04T01:22:23Z",
+        "message": "SIMD-0676: On-Chain Epoch Stakes (#676)",
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/1974773ff2279699b534e41934248c40a1413bfa"
+      },
       {
         "sha": "84d9b495",
         "date": "2026-12-01T21:26:23Z",
@@ -163,16 +169,16 @@
         "date": "2026-11-27T11:41:48Z",
         "message": "SIMD-0579: Keccak-p1600 syscall (#579)",
         "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/7a56bc9241056930caa2312bf0c8790a6799bccf"
-      },
-      {
-        "sha": "1536c3ec",
-        "date": "2026-11-26T00:08:48Z",
-        "message": "Withdraw SIMD-0506 (#738)",
-        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/1536c3eceda1779de191453246f939e53d8d7c94"
       }
     ]
   },
   "anomalies": [
+    {
+      "level": "warn",
+      "metric": "avg_tps_12m",
+      "message": "TPS is below configured floor",
+      "value": 1167.4583333333333
+    },
     {
       "level": "critical",
       "metric": "delinquent_pct",
