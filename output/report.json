@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T01:44:13Z",
+    "generated_at": "2026-12-06T10:28:40Z",
     "fixture": false,
     "schema_version": 1,
     "source_status": {
@@ -16,18 +16,18 @@
     }
   },
   "network": {
-    "slot": 478000494,
-    "block_height": 456009898,
+    "slot": 478148076,
+    "block_height": 456157281,
     "epoch": 1106,
-    "epoch_progress_pct": 48.2625,
-    "avg_tps_12m": 1537.5652777777777,
-    "median_tps_12m": 1546.2583333333332,
-    "avg_slot_ms_12m": 213.05871907813844,
-    "active_validators": 638,
-    "delinquent_validators": 36,
-    "delinquent_pct": 5.341246290801187,
-    "active_stake_sol": 415871088.3091516,
-    "top10_stake_pct": 24.774502883963105,
+    "epoch_progress_pct": 82.425,
+    "avg_tps_12m": 1452.3958333333333,
+    "median_tps_12m": 1417.1833333333334,
+    "avg_slot_ms_12m": 213.16787011777345,
+    "active_validators": 639,
+    "delinquent_validators": 35,
+    "delinquent_pct": 5.192878338278931,
+    "active_stake_sol": 415871543.49574566,
+    "top10_stake_pct": 24.77447576736481,
     "top_validators": [
       {
         "identity": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
@@ -80,14 +80,14 @@
         "commission_pct": 5
       }
     ],
-    "circulating_supply_sol": 593057052.0111979,
-    "total_supply_sol": 638770972.6881046,
+    "circulating_supply_sol": 593056934.5491399,
+    "total_supply_sol": 638770855.2458918,
     "inflation_rate_pct": 3.5255761393155014
   },
   "economics": {
-    "sol_price_usd": 58.26,
-    "sol_24h_change_pct": 5.185526398039013,
-    "sol_market_cap_usd": 34538325649.561226
+    "sol_price_usd": 59.96,
+    "sol_24h_change_pct": 5.13675695751973,
+    "sol_market_cap_usd": 35595392667.89573
   },
   "growth": {
     "tokenized_assets_note": "Tokenized equities volume is intentionally left source-pluggable; no reliable keyless canonical endpoint is assumed.",
@@ -174,10 +174,16 @@
   },
   "anomalies": [
     {
+      "level": "warn",
+      "metric": "avg_tps_12m",
+      "message": "TPS is below configured floor",
+      "value": 1452.3958333333333
+    },
+    {
       "level": "critical",
       "metric": "delinquent_pct",
       "message": "Validator delinquency is elevated",
-      "value": 5.341246290801187
+      "value": 5.192878338278931
     }
   ]
 }\n
