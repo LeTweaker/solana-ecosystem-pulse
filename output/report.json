@@ -1,189 +1,106 @@
 {
   "meta": {
-    "generated_at": "2026-12-07T11:40:20Z",
+    "generated_at": "2026-12-08T02:09:48Z",
     "fixture": false,
     "schema_version": 1,
     "source_status": {
       "rpc": "ok",
       "defillama": "error",
       "market": "ok",
-      "development": "ok",
+      "development": "error",
       "news": "error"
     },
     "errors": {
       "defillama": "HTTPError: HTTP Error 400: Bad Request",
+      "development": "HTTPError: HTTP Error 403: rate limit exceeded",
       "news": "HTTPError: HTTP Error 429: Too Many Requests"
     }
   },
   "network": {
-    "slot": 478573247,
-    "block_height": 456582188,
-    "epoch": 1107,
-    "epoch_progress_pct": 80.84421296296296,
-    "avg_tps_12m": 1172.4430555555557,
-    "median_tps_12m": 1182.2166666666667,
-    "avg_slot_ms_12m": 213.87553628410078,
-    "active_validators": 639,
-    "delinquent_validators": 35,
-    "delinquent_pct": 5.192878338278931,
-    "active_stake_sol": 415461649.5413805,
-    "top10_stake_pct": 24.793730605585562,
+    "slot": 478817859,
+    "block_height": 456826653,
+    "epoch": 1108,
+    "epoch_progress_pct": 37.46736111111111,
+    "avg_tps_12m": 1859.6958333333332,
+    "median_tps_12m": 1775.6,
+    "avg_slot_ms_12m": 213.91482408064746,
+    "active_validators": 636,
+    "delinquent_validators": 38,
+    "delinquent_pct": 5.637982195845697,
+    "active_stake_sol": 414199468.36896574,
+    "top10_stake_pct": 24.84431721069285,
     "top_validators": [
       {
         "identity": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
-        "stake_sol": 16274084.161020476,
+        "stake_sol": 16274243.411347054,
         "commission_pct": 0
       },
       {
         "identity": "Fd7btgySsrjuo25CJCj7oE7VPMyezDhnx7pZkj2v69Nk",
-        "stake_sol": 16122930.012503607,
+        "stake_sol": 16182802.06059169,
         "commission_pct": 7
       },
       {
         "identity": "DRpbCBMxVnDK7maPM5tGv6MvB3v1sRMC86PZ8okm21hy",
-        "stake_sol": 11313098.229070965,
+        "stake_sol": 11051685.434692835,
         "commission_pct": 0
       },
       {
         "identity": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
-        "stake_sol": 10151958.45931336,
+        "stake_sol": 10154922.514688376,
         "commission_pct": 0
       },
       {
         "identity": "7jtWrBuj9k2E5RnoHGWSBosBwqwjZMvEnhe9qGLJdhT4",
-        "stake_sol": 10030193.977051316,
+        "stake_sol": 10081223.455913404,
         "commission_pct": 10
       },
       {
         "identity": "C8Bey3LKVJHVqN6xPTeW8WJfUgFQAeGNBpT4Rp99JP1k",
-        "stake_sol": 9023172.095285617,
+        "stake_sol": 9027322.785445092,
         "commission_pct": 7
       },
       {
         "identity": "JUPiTERkf97eKN222JwY7bkpWuJnwqKtT44fsbJfhkr",
-        "stake_sol": 8846835.158739211,
+        "stake_sol": 8860042.931509186,
         "commission_pct": 5
       },
       {
         "identity": "EvnRmnMrd69kFdbLMxWkTn1icZ7DCceRhvmb2SJXqDo4",
-        "stake_sol": 7926475.216249829,
+        "stake_sol": 7932067.841994434,
         "commission_pct": 7
       },
       {
         "identity": "Awes4Tr6TX8JDzEhCZY2QVNimT6iD1zWHzf1vNyGvpLM",
-        "stake_sol": 6930093.699100838,
+        "stake_sol": 6931307.938076746,
         "commission_pct": 0
       },
       {
         "identity": "5pPRHniefFjkiaArbGX3Y8NUysJmQ9tMZg3FrFGwHzSm",
-        "stake_sol": 6389601.14847667,
+        "stake_sol": 6409411.432330433,
         "commission_pct": 5
       }
     ],
-    "circulating_supply_sol": 593756469.4900467,
-    "total_supply_sol": 638831346.3660014,
-    "inflation_rate_pct": 3.5240077405792674
+    "circulating_supply_sol": 593811415.9576488,
+    "total_supply_sol": 638892024.6846237,
+    "inflation_rate_pct": 3.522440039565759
   },
   "economics": {
-    "sol_price_usd": 62.27,
-    "sol_24h_change_pct": 3.8081995542198634,
-    "sol_market_cap_usd": 36961139640.84939
+    "sol_price_usd": 59.16,
+    "sol_24h_change_pct": -3.4005925443159986,
+    "sol_market_cap_usd": 35155189697.53947
   },
   "growth": {
     "tokenized_assets_note": "Tokenized equities volume is intentionally left source-pluggable; no reliable keyless canonical endpoint is assumed.",
     "daily_active_addresses": null
   },
-  "development": {
-    "agave_releases": [
-      {
-        "tag": "v4.5.0-rc.1",
-        "published_at": "2026-11-27T18:56:05Z",
-        "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.1"
-      },
-      {
-        "tag": "v4.4.2",
-        "published_at": "2026-11-27T19:04:56Z",
-        "url": "https://github.com/anza-xyz/agave/releases/tag/v4.4.2"
-      },
-      {
-        "tag": "v4.5.0-rc.0",
-        "published_at": "2026-11-25T19:04:00Z",
-        "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.0"
-      },
-      {
-        "tag": "v5.0.0-alpha.1",
-        "published_at": "2026-11-19T20:57:32Z",
-        "url": "https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.1"
-      },
-      {
-        "tag": "v4.5.0-beta.0",
-        "published_at": "2026-11-06T08:17:22Z",
-        "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.0-beta.0"
-      }
-    ],
-    "recent_simd_commits": [
-      {
-        "sha": "1974773f",
-        "date": "2026-12-04T01:22:23Z",
-        "message": "SIMD-0676: On-Chain Epoch Stakes (#676)",
-        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/1974773ff2279699b534e41934248c40a1413bfa"
-      },
-      {
-        "sha": "84d9b495",
-        "date": "2026-12-01T21:26:23Z",
-        "message": "rewards: Use live block commission collector (#700)",
-        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/84d9b495da43121f6b140e7663e90006f0f15abb"
-      },
-      {
-        "sha": "9aff56d7",
-        "date": "2026-12-01T19:46:53Z",
-        "message": "VoteStateV5: updates to break dependency on SIMD-0674 (#740)",
-        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/9aff56d713f8599714ac091b660cd7c818872105"
-      },
-      {
-        "sha": "7ce5ed14",
-        "date": "2026-12-01T17:45:17Z",
-        "message": "SIMD-0741: Remove Transaction V0 (#741)",
-        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/7ce5ed14a177a1473cb64e897404b98fd4081c4b"
-      },
-      {
-        "sha": "8ffed2dd",
-        "date": "2026-12-01T05:29:00Z",
-        "message": "SIMD-0645: SVM JIT intrinsics sol_multi3 (#645)",
-        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/8ffed2dd3805c2e2f4809c499105bbdf93efbdcb"
-      },
-      {
-        "sha": "22864419",
-        "date": "2026-11-30T23:35:48Z",
-        "message": "SIMD-0743: Increase TxV1 Account Lock Limit to 128 (#743)",
-        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/22864419d5cd57ba9bea0a004cc0aeda91cec489"
-      },
-      {
-        "sha": "40a236e2",
-        "date": "2026-11-30T23:35:42Z",
-        "message": "SIMD-0742: Increase TxV1 Size Limit to 8192 Bytes (#742)",
-        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/40a236e2d6027d4ed2d9eadb44db47303671b708"
-      },
-      {
-        "sha": "7a56bc92",
-        "date": "2026-11-27T11:41:48Z",
-        "message": "SIMD-0579: Keccak-p1600 syscall (#579)",
-        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/7a56bc9241056930caa2312bf0c8790a6799bccf"
-      }
-    ]
-  },
+  "development": {},
   "anomalies": [
-    {
-      "level": "warn",
-      "metric": "avg_tps_12m",
-      "message": "TPS is below configured floor",
-      "value": 1172.4430555555557
-    },
     {
       "level": "critical",
       "metric": "delinquent_pct",
       "message": "Validator delinquency is elevated",
-      "value": 5.192878338278931
+      "value": 5.637982195845697
     }
   ]
 }\n
