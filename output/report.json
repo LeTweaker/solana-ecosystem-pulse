@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T13:20:23Z",
+    "generated_at": "2026-12-09T00:47:41Z",
     "fixture": false,
     "schema_version": 1,
     "source_status": {
@@ -16,78 +16,78 @@
     }
   },
   "network": {
-    "slot": 479006422,
-    "block_height": 457015155,
-    "epoch": 1108,
-    "epoch_progress_pct": 81.1162037037037,
-    "avg_tps_12m": 1151.8291666666667,
-    "median_tps_12m": 1094.4666666666667,
-    "avg_slot_ms_12m": 211.72159678457254,
-    "active_validators": 637,
-    "delinquent_validators": 37,
-    "delinquent_pct": 5.489614243323442,
-    "active_stake_sol": 414388081.45877653,
-    "top10_stake_pct": 24.833009058641636,
+    "slot": 479199413,
+    "block_height": 457207925,
+    "epoch": 1109,
+    "epoch_progress_pct": 25.790046296296296,
+    "avg_tps_12m": 2060.5527777777775,
+    "median_tps_12m": 2009.4499999999998,
+    "avg_slot_ms_12m": 213.17192421522046,
+    "active_validators": 636,
+    "delinquent_validators": 38,
+    "delinquent_pct": 5.637982195845697,
+    "active_stake_sol": 412608777.62633014,
+    "top10_stake_pct": 25.083109418414725,
     "top_validators": [
       {
         "identity": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
-        "stake_sol": 16274243.411347054,
+        "stake_sol": 16257790.431865774,
         "commission_pct": 0
       },
       {
         "identity": "Fd7btgySsrjuo25CJCj7oE7VPMyezDhnx7pZkj2v69Nk",
-        "stake_sol": 16182802.06059169,
+        "stake_sol": 16202295.928218853,
         "commission_pct": 7
       },
       {
         "identity": "DRpbCBMxVnDK7maPM5tGv6MvB3v1sRMC86PZ8okm21hy",
-        "stake_sol": 11051685.434692835,
-        "commission_pct": 0
-      },
-      {
-        "identity": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
-        "stake_sol": 10154922.514688376,
+        "stake_sol": 11349122.575707406,
         "commission_pct": 0
       },
       {
         "identity": "7jtWrBuj9k2E5RnoHGWSBosBwqwjZMvEnhe9qGLJdhT4",
-        "stake_sol": 10081223.455913404,
+        "stake_sol": 10218770.21099042,
         "commission_pct": 10
       },
       {
+        "identity": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
+        "stake_sol": 10157192.363633448,
+        "commission_pct": 0
+      },
+      {
         "identity": "C8Bey3LKVJHVqN6xPTeW8WJfUgFQAeGNBpT4Rp99JP1k",
-        "stake_sol": 9027322.785445092,
+        "stake_sol": 9023233.388609271,
         "commission_pct": 7
       },
       {
         "identity": "JUPiTERkf97eKN222JwY7bkpWuJnwqKtT44fsbJfhkr",
-        "stake_sol": 8860042.931509186,
+        "stake_sol": 8889432.500535903,
         "commission_pct": 5
       },
       {
         "identity": "EvnRmnMrd69kFdbLMxWkTn1icZ7DCceRhvmb2SJXqDo4",
-        "stake_sol": 7932067.841994434,
+        "stake_sol": 7941889.648977282,
         "commission_pct": 7
       },
       {
         "identity": "Awes4Tr6TX8JDzEhCZY2QVNimT6iD1zWHzf1vNyGvpLM",
-        "stake_sol": 6931307.938076746,
+        "stake_sol": 7033698.689657491,
         "commission_pct": 0
       },
       {
         "identity": "5pPRHniefFjkiaArbGX3Y8NUysJmQ9tMZg3FrFGwHzSm",
-        "stake_sol": 6409411.432330433,
+        "stake_sol": 6421685.423800029,
         "commission_pct": 5
       }
     ],
-    "circulating_supply_sol": 593811281.1591555,
-    "total_supply_sol": 638891891.6473408,
-    "inflation_rate_pct": 3.522440039565759
+    "circulating_supply_sol": 593866248.0637503,
+    "total_supply_sol": 638952675.1826695,
+    "inflation_rate_pct": 3.5208730359645863
   },
   "economics": {
-    "sol_price_usd": 59.82,
-    "sol_24h_change_pct": -2.5463060305404333,
-    "sol_market_cap_usd": 35540807770.48141
+    "sol_price_usd": 60.07,
+    "sol_24h_change_pct": 1.8011224947060183,
+    "sol_market_cap_usd": 35672074043.67995
   },
   "growth": {
     "tokenized_assets_note": "Tokenized equities volume is intentionally left source-pluggable; no reliable keyless canonical endpoint is assumed.",
@@ -95,6 +95,16 @@
   },
   "development": {
     "agave_releases": [
+      {
+        "tag": "v4.5.0",
+        "published_at": "2026-12-08T21:55:58Z",
+        "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.0"
+      },
+      {
+        "tag": "v5.0.0-alpha.2",
+        "published_at": "2026-12-08T14:53:34Z",
+        "url": "https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.2"
+      },
       {
         "tag": "v4.5.0-rc.1",
         "published_at": "2026-11-27T18:56:05Z",
@@ -109,16 +119,6 @@
         "tag": "v4.5.0-rc.0",
         "published_at": "2026-11-25T19:04:00Z",
         "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.0"
-      },
-      {
-        "tag": "v5.0.0-alpha.1",
-        "published_at": "2026-11-19T20:57:32Z",
-        "url": "https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.1"
-      },
-      {
-        "tag": "v4.5.0-beta.0",
-        "published_at": "2026-11-06T08:17:22Z",
-        "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.0-beta.0"
       }
     ],
     "recent_simd_commits": [
@@ -174,16 +174,10 @@
   },
   "anomalies": [
     {
-      "level": "warn",
-      "metric": "avg_tps_12m",
-      "message": "TPS is below configured floor",
-      "value": 1151.8291666666667
-    },
-    {
       "level": "critical",
       "metric": "delinquent_pct",
       "message": "Validator delinquency is elevated",
-      "value": 5.489614243323442
+      "value": 5.637982195845697
     }
   ]
 }\n
