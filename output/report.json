@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-09T00:47:41Z",
+    "generated_at": "2026-12-09T12:51:44Z",
     "fixture": false,
     "schema_version": 1,
     "source_status": {
@@ -16,18 +16,18 @@
     }
   },
   "network": {
-    "slot": 479199413,
-    "block_height": 457207925,
+    "slot": 479403028,
+    "block_height": 457411228,
     "epoch": 1109,
-    "epoch_progress_pct": 25.790046296296296,
-    "avg_tps_12m": 2060.5527777777775,
-    "median_tps_12m": 2009.4499999999998,
-    "avg_slot_ms_12m": 213.17192421522046,
+    "epoch_progress_pct": 72.92314814814814,
+    "avg_tps_12m": 1461.2430555555557,
+    "median_tps_12m": 1445.5833333333333,
+    "avg_slot_ms_12m": 214.18073502112136,
     "active_validators": 636,
     "delinquent_validators": 38,
     "delinquent_pct": 5.637982195845697,
-    "active_stake_sol": 412608777.62633014,
-    "top10_stake_pct": 25.083109418414725,
+    "active_stake_sol": 412571730.60595405,
+    "top10_stake_pct": 25.08536176484756,
     "top_validators": [
       {
         "identity": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
@@ -80,14 +80,14 @@
         "commission_pct": 5
       }
     ],
-    "circulating_supply_sol": 593866248.0637503,
-    "total_supply_sol": 638952675.1826695,
+    "circulating_supply_sol": 593866098.0411862,
+    "total_supply_sol": 638952525.8322456,
     "inflation_rate_pct": 3.5208730359645863
   },
   "economics": {
-    "sol_price_usd": 60.07,
-    "sol_24h_change_pct": 1.8011224947060183,
-    "sol_market_cap_usd": 35672074043.67995
+    "sol_price_usd": 61.96,
+    "sol_24h_change_pct": 3.2830635670651267,
+    "sol_market_cap_usd": 36771993744.28727
   },
   "growth": {
     "tokenized_assets_note": "Tokenized equities volume is intentionally left source-pluggable; no reliable keyless canonical endpoint is assumed.",
@@ -173,6 +173,12 @@
     ]
   },
   "anomalies": [
+    {
+      "level": "warn",
+      "metric": "avg_tps_12m",
+      "message": "TPS is below configured floor",
+      "value": 1461.2430555555557
+    },
     {
       "level": "critical",
       "metric": "delinquent_pct",
