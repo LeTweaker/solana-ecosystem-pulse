@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-10T19:51:05Z",
+    "generated_at": "2026-12-11T10:19:46Z",
     "fixture": false,
     "schema_version": 1,
     "source_status": {
@@ -16,78 +16,78 @@
     }
   },
   "network": {
-    "slot": 479923429,
-    "block_height": 457931238,
-    "epoch": 1110,
-    "epoch_progress_pct": 93.3863425925926,
-    "avg_tps_12m": 1905.7444444444445,
-    "median_tps_12m": 1902.2333333333333,
-    "avg_slot_ms_12m": 214.61629209080039,
-    "active_validators": 637,
-    "delinquent_validators": 38,
-    "delinquent_pct": 5.62962962962963,
-    "active_stake_sol": 413618898.4846579,
-    "top10_stake_pct": 25.032471801029335,
+    "slot": 480166336,
+    "block_height": 458173944,
+    "epoch": 1111,
+    "epoch_progress_pct": 49.614814814814814,
+    "avg_tps_12m": 1436.3819444444443,
+    "median_tps_12m": 1393.75,
+    "avg_slot_ms_12m": 214.38728600570548,
+    "active_validators": 636,
+    "delinquent_validators": 42,
+    "delinquent_pct": 6.1946902654867255,
+    "active_stake_sol": 412083507.5766768,
+    "top10_stake_pct": 25.108446847076422,
     "top_validators": [
       {
         "identity": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
-        "stake_sol": 16329807.643396156,
+        "stake_sol": 16336393.912465267,
         "commission_pct": 0
       },
       {
-        "identity": "Fd7btgySsrjuo25CJCj7oE7VPMyezDhnx7pZkj2v69Nk",
-        "stake_sol": 16203185.07032534,
+        "identity": "AgasPtDaFpC1b9Zuj2xG5CzppnnySEE6F59Yk9KszXzZ",
+        "stake_sol": 16316860.266139032,
         "commission_pct": 7
       },
       {
         "identity": "DRpbCBMxVnDK7maPM5tGv6MvB3v1sRMC86PZ8okm21hy",
-        "stake_sol": 11479219.496733664,
+        "stake_sol": 11404733.510491407,
         "commission_pct": 0
       },
       {
         "identity": "7jtWrBuj9k2E5RnoHGWSBosBwqwjZMvEnhe9qGLJdhT4",
-        "stake_sol": 10197784.436737472,
+        "stake_sol": 10173284.089440105,
         "commission_pct": 10
       },
       {
         "identity": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
-        "stake_sol": 10103111.447974805,
+        "stake_sol": 9966166.969630873,
         "commission_pct": 0
       },
       {
-        "identity": "C8Bey3LKVJHVqN6xPTeW8WJfUgFQAeGNBpT4Rp99JP1k",
-        "stake_sol": 8931991.634834334,
+        "identity": "E8fRwe9kbkZLYVMq218BAD5fuTqQQe2ukr97cDSwbNTE",
+        "stake_sol": 8978084.538204644,
         "commission_pct": 7
       },
       {
         "identity": "JUPiTERkf97eKN222JwY7bkpWuJnwqKtT44fsbJfhkr",
-        "stake_sol": 8901116.815324696,
+        "stake_sol": 8949201.155237857,
         "commission_pct": 5
       },
       {
         "identity": "EvnRmnMrd69kFdbLMxWkTn1icZ7DCceRhvmb2SJXqDo4",
-        "stake_sol": 7947829.220741713,
+        "stake_sol": 7984246.717698243,
         "commission_pct": 7
       },
       {
         "identity": "Awes4Tr6TX8JDzEhCZY2QVNimT6iD1zWHzf1vNyGvpLM",
-        "stake_sol": 7006837.423479458,
+        "stake_sol": 6909490.336649243,
         "commission_pct": 0
       },
       {
         "identity": "5pPRHniefFjkiaArbGX3Y8NUysJmQ9tMZg3FrFGwHzSm",
-        "stake_sol": 6438150.937352484,
+        "stake_sol": 6449306.969501371,
         "commission_pct": 5
       }
     ],
-    "circulating_supply_sol": 593920699.4430195,
-    "total_supply_sol": 639012890.3085725,
-    "inflation_rate_pct": 3.5193067294654954
+    "circulating_supply_sol": 594180746.7832087,
+    "total_supply_sol": 639073579.5814533,
+    "inflation_rate_pct": 3.517741119758372
   },
   "economics": {
-    "sol_price_usd": 59.38,
-    "sol_24h_change_pct": -2.936245614085919,
-    "sol_market_cap_usd": 35264626833.52227
+    "sol_price_usd": 57.48,
+    "sol_24h_change_pct": -3.5274447226718513,
+    "sol_market_cap_usd": 34146640415.49452
   },
   "growth": {
     "tokenized_assets_note": "Tokenized equities volume is intentionally left source-pluggable; no reliable keyless canonical endpoint is assumed.",
@@ -174,10 +174,16 @@
   },
   "anomalies": [
     {
+      "level": "warn",
+      "metric": "avg_tps_12m",
+      "message": "TPS is below configured floor",
+      "value": 1436.3819444444443
+    },
+    {
       "level": "critical",
       "metric": "delinquent_pct",
       "message": "Validator delinquency is elevated",
-      "value": 5.62962962962963
+      "value": 6.1946902654867255
     }
   ]
 }\n
