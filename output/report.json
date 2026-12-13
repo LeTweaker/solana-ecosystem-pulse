@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-12T19:50:42Z",
+    "generated_at": "2026-12-13T08:39:59Z",
     "fixture": false,
     "schema_version": 1,
     "source_status": {
@@ -16,78 +16,78 @@
     }
   },
   "network": {
-    "slot": 480728945,
-    "block_height": 458736251,
-    "epoch": 1112,
-    "epoch_progress_pct": 79.84837962962963,
-    "avg_tps_12m": 1772.5930555555558,
-    "median_tps_12m": 1791.8083333333334,
-    "avg_slot_ms_12m": 214.23036596730333,
-    "active_validators": 637,
+    "slot": 480944014,
+    "block_height": 458951143,
+    "epoch": 1113,
+    "epoch_progress_pct": 29.63287037037037,
+    "avg_tps_12m": 1291.5458333333333,
+    "median_tps_12m": 1195.0583333333334,
+    "avg_slot_ms_12m": 214.69808463802522,
+    "active_validators": 638,
     "delinquent_validators": 44,
-    "delinquent_pct": 6.461086637298091,
-    "active_stake_sol": 413859158.9032761,
-    "top10_stake_pct": 25.02271919974963,
+    "delinquent_pct": 6.451612903225806,
+    "active_stake_sol": 414064688.1579801,
+    "top10_stake_pct": 25.021174670713535,
     "top_validators": [
       {
         "identity": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
-        "stake_sol": 16346657.805200487,
+        "stake_sol": 16370082.620533276,
         "commission_pct": 0
       },
       {
         "identity": "AgasPtDaFpC1b9Zuj2xG5CzppnnySEE6F59Yk9KszXzZ",
-        "stake_sol": 16329427.000210136,
+        "stake_sol": 16344582.413354235,
         "commission_pct": 7
       },
       {
         "identity": "DRpbCBMxVnDK7maPM5tGv6MvB3v1sRMC86PZ8okm21hy",
-        "stake_sol": 11401710.299401307,
+        "stake_sol": 11392761.928229405,
         "commission_pct": 0
       },
       {
         "identity": "7jtWrBuj9k2E5RnoHGWSBosBwqwjZMvEnhe9qGLJdhT4",
-        "stake_sol": 10238974.793178383,
+        "stake_sol": 10265394.070516823,
         "commission_pct": 10
       },
       {
         "identity": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
-        "stake_sol": 9968108.628570467,
+        "stake_sol": 9970398.786724657,
         "commission_pct": 0
       },
       {
         "identity": "E8fRwe9kbkZLYVMq218BAD5fuTqQQe2ukr97cDSwbNTE",
-        "stake_sol": 8988782.279616514,
+        "stake_sol": 8975460.340559976,
         "commission_pct": 7
       },
       {
         "identity": "JUPiTERkf97eKN222JwY7bkpWuJnwqKtT44fsbJfhkr",
-        "stake_sol": 8928114.181755643,
+        "stake_sol": 8932296.890760407,
         "commission_pct": 5
       },
       {
         "identity": "EvnRmnMrd69kFdbLMxWkTn1icZ7DCceRhvmb2SJXqDo4",
-        "stake_sol": 7985454.844012791,
+        "stake_sol": 7971463.114466049,
         "commission_pct": 7
       },
       {
         "identity": "Awes4Tr6TX8JDzEhCZY2QVNimT6iD1zWHzf1vNyGvpLM",
-        "stake_sol": 6910241.533027273,
+        "stake_sol": 6910640.779047567,
         "commission_pct": 0
       },
       {
         "identity": "5pPRHniefFjkiaArbGX3Y8NUysJmQ9tMZg3FrFGwHzSm",
-        "stake_sol": 6461343.849839395,
+        "stake_sol": 6470767.929561107,
         "commission_pct": 5
       }
     ],
-    "circulating_supply_sol": 594235605.6542857,
-    "total_supply_sol": 639133964.7270517,
-    "inflation_rate_pct": 3.5161762065332383
+    "circulating_supply_sol": 594326996.9165779,
+    "total_supply_sol": 639194702.4053893,
+    "inflation_rate_pct": 3.5146119894802568
   },
   "economics": {
-    "sol_price_usd": 57.54,
-    "sol_24h_change_pct": 2.4904387830810926,
-    "sol_market_cap_usd": 34190255091.59498
+    "sol_price_usd": 57.98,
+    "sol_24h_change_pct": 0.5506218538149125,
+    "sol_market_cap_usd": 34457399046.036896
   },
   "growth": {
     "tokenized_assets_note": "Tokenized equities volume is intentionally left source-pluggable; no reliable keyless canonical endpoint is assumed.",
@@ -174,10 +174,16 @@
   },
   "anomalies": [
     {
+      "level": "warn",
+      "metric": "avg_tps_12m",
+      "message": "TPS is below configured floor",
+      "value": 1291.5458333333333
+    },
+    {
       "level": "critical",
       "metric": "delinquent_pct",
       "message": "Validator delinquency is elevated",
-      "value": 6.461086637298091
+      "value": 6.451612903225806
     }
   ]
 }\n
