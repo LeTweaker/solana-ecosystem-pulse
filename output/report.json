@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-14T01:01:45Z",
+    "generated_at": "2026-12-14T15:44:43Z",
     "fixture": false,
     "schema_version": 1,
     "source_status": {
@@ -16,78 +16,78 @@
     }
   },
   "network": {
-    "slot": 481218254,
-    "block_height": 459225286,
-    "epoch": 1113,
-    "epoch_progress_pct": 93.11435185185185,
-    "avg_tps_12m": 1523.923611111111,
-    "median_tps_12m": 1510.7833333333333,
-    "avg_slot_ms_12m": 214.433332956672,
-    "active_validators": 637,
-    "delinquent_validators": 45,
-    "delinquent_pct": 6.5982404692082115,
-    "active_stake_sol": 414256620.54858816,
-    "top10_stake_pct": 25.009581919669476,
+    "slot": 481463778,
+    "block_height": 459467142,
+    "epoch": 1114,
+    "epoch_progress_pct": 49.94861111111111,
+    "avg_tps_12m": 2658.1749999999997,
+    "median_tps_12m": 2733.416666666667,
+    "avg_slot_ms_12m": 217.9787514257931,
+    "active_validators": 635,
+    "delinquent_validators": 47,
+    "delinquent_pct": 6.891495601173021,
+    "active_stake_sol": 413572323.6188356,
+    "top10_stake_pct": 25.01961981033918,
     "top_validators": [
       {
         "identity": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
-        "stake_sol": 16370082.620533276,
+        "stake_sol": 16457490.101986917,
         "commission_pct": 0
       },
       {
         "identity": "AgasPtDaFpC1b9Zuj2xG5CzppnnySEE6F59Yk9KszXzZ",
-        "stake_sol": 16344582.413354235,
+        "stake_sol": 16351296.551645694,
         "commission_pct": 7
       },
       {
         "identity": "DRpbCBMxVnDK7maPM5tGv6MvB3v1sRMC86PZ8okm21hy",
-        "stake_sol": 11392761.928229405,
+        "stake_sol": 11114373.682278004,
         "commission_pct": 0
       },
       {
         "identity": "7jtWrBuj9k2E5RnoHGWSBosBwqwjZMvEnhe9qGLJdhT4",
-        "stake_sol": 10265394.070516823,
+        "stake_sol": 10289150.442044852,
         "commission_pct": 10
       },
       {
         "identity": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
-        "stake_sol": 9970398.786724657,
+        "stake_sol": 9972248.160570577,
         "commission_pct": 0
       },
       {
         "identity": "E8fRwe9kbkZLYVMq218BAD5fuTqQQe2ukr97cDSwbNTE",
-        "stake_sol": 8975460.340559976,
+        "stake_sol": 8979716.461600829,
         "commission_pct": 7
       },
       {
         "identity": "JUPiTERkf97eKN222JwY7bkpWuJnwqKtT44fsbJfhkr",
-        "stake_sol": 8932296.890760407,
+        "stake_sol": 8868351.657494389,
         "commission_pct": 5
       },
       {
         "identity": "EvnRmnMrd69kFdbLMxWkTn1icZ7DCceRhvmb2SJXqDo4",
-        "stake_sol": 7971463.114466049,
+        "stake_sol": 8055888.652981726,
         "commission_pct": 7
       },
       {
         "identity": "Awes4Tr6TX8JDzEhCZY2QVNimT6iD1zWHzf1vNyGvpLM",
-        "stake_sol": 6910640.779047567,
+        "stake_sol": 6913854.212308902,
         "commission_pct": 0
       },
       {
         "identity": "5pPRHniefFjkiaArbGX3Y8NUysJmQ9tMZg3FrFGwHzSm",
-        "stake_sol": 6470767.929561107,
+        "stake_sol": 6471853.087306375,
         "commission_pct": 5
       }
     ],
-    "circulating_supply_sol": 594326758.4236526,
-    "total_supply_sol": 639194466.0828029,
-    "inflation_rate_pct": 3.5146119894802568
+    "circulating_supply_sol": 594381543.1532716,
+    "total_supply_sol": 639255125.4574077,
+    "inflation_rate_pct": 3.5130484682897243
   },
   "economics": {
-    "sol_price_usd": 57.55,
-    "sol_24h_change_pct": 0.40468074748740995,
-    "sol_market_cap_usd": 34205211075.021965
+    "sol_price_usd": 57.82,
+    "sol_24h_change_pct": 0.29195122554892755,
+    "sol_market_cap_usd": 34381139852.687225
   },
   "growth": {
     "tokenized_assets_note": "Tokenized equities volume is intentionally left source-pluggable; no reliable keyless canonical endpoint is assumed.",
@@ -177,7 +177,7 @@
       "level": "critical",
       "metric": "delinquent_pct",
       "message": "Validator delinquency is elevated",
-      "value": 6.5982404692082115
+      "value": 6.891495601173021
     }
   ]
 }\n
