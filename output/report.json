@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T18:00:33Z",
+    "generated_at": "2026-12-17T00:12:26Z",
     "fixture": false,
     "schema_version": 1,
     "source_status": {
@@ -16,18 +16,18 @@
     }
   },
   "network": {
-    "slot": 482296389,
-    "block_height": 460298787,
+    "slot": 482399527,
+    "block_height": 460401683,
     "epoch": 1116,
-    "epoch_progress_pct": 42.68263888888889,
-    "avg_tps_12m": 2294.623611111111,
-    "median_tps_12m": 2344.883333333333,
-    "avg_slot_ms_12m": 217.95136331711205,
-    "active_validators": 636,
-    "delinquent_validators": 46,
-    "delinquent_pct": 6.744868035190616,
-    "active_stake_sol": 415752568.2686512,
-    "top10_stake_pct": 24.96069880391204,
+    "epoch_progress_pct": 66.55717592592593,
+    "avg_tps_12m": 1970.048611111111,
+    "median_tps_12m": 1942.25,
+    "avg_slot_ms_12m": 215.246937648865,
+    "active_validators": 637,
+    "delinquent_validators": 45,
+    "delinquent_pct": 6.5982404692082115,
+    "active_stake_sol": 415752571.2678066,
+    "top10_stake_pct": 24.960698623850583,
     "top_validators": [
       {
         "identity": "AgasPtDaFpC1b9Zuj2xG5CzppnnySEE6F59Yk9KszXzZ",
@@ -80,14 +80,14 @@
         "commission_pct": 5
       }
     ],
-    "circulating_supply_sol": 595596323.2941346,
-    "total_supply_sol": 639375090.8290336,
+    "circulating_supply_sol": 595597549.8164482,
+    "total_supply_sol": 639374967.811026,
     "inflation_rate_pct": 3.5099235122578927
   },
   "economics": {
-    "sol_price_usd": 53.11,
-    "sol_24h_change_pct": -3.995575957573278,
-    "sol_market_cap_usd": 31642570234.11961
+    "sol_price_usd": 54.11,
+    "sol_24h_change_pct": -1.1844849179761328,
+    "sol_market_cap_usd": 32208523178.433968
   },
   "growth": {
     "tokenized_assets_note": "Tokenized equities volume is intentionally left source-pluggable; no reliable keyless canonical endpoint is assumed.",
@@ -177,7 +177,7 @@
       "level": "critical",
       "metric": "delinquent_pct",
       "message": "Validator delinquency is elevated",
-      "value": 6.744868035190616
+      "value": 6.5982404692082115
     }
   ]
 }\n
