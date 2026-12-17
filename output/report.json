@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T13:15:56Z",
+    "generated_at": "2026-12-17T18:30:12Z",
     "fixture": false,
     "schema_version": 1,
     "source_status": {
@@ -16,18 +16,18 @@
     }
   },
   "network": {
-    "slot": 482618844,
-    "block_height": 460620882,
+    "slot": 482706597,
+    "block_height": 460708492,
     "epoch": 1117,
-    "epoch_progress_pct": 17.325,
-    "avg_tps_12m": 1507.7958333333333,
-    "median_tps_12m": 1343.225,
-    "avg_slot_ms_12m": 214.00279129458218,
-    "active_validators": 639,
-    "delinquent_validators": 44,
-    "delinquent_pct": 6.44216691068814,
-    "active_stake_sol": 413083380.28770024,
-    "top10_stake_pct": 25.143080332307573,
+    "epoch_progress_pct": 37.638194444444444,
+    "avg_tps_12m": 2383.409722222222,
+    "median_tps_12m": 2194.4750000000004,
+    "avg_slot_ms_12m": 215.406217254496,
+    "active_validators": 638,
+    "delinquent_validators": 45,
+    "delinquent_pct": 6.588579795021962,
+    "active_stake_sol": 413083377.28854483,
+    "top10_stake_pct": 25.14308051485669,
     "top_validators": [
       {
         "identity": "AgasPtDaFpC1b9Zuj2xG5CzppnnySEE6F59Yk9KszXzZ",
@@ -80,14 +80,14 @@
         "commission_pct": 5
       }
     ],
-    "circulating_supply_sol": 595652611.1612161,
-    "total_supply_sol": 639435535.5391865,
+    "circulating_supply_sol": 595652446.7023789,
+    "total_supply_sol": 639435372.1536256,
     "inflation_rate_pct": 3.5083620767978783
   },
   "economics": {
-    "sol_price_usd": 57.03,
-    "sol_24h_change_pct": 3.5269143942509675,
-    "sol_market_cap_usd": 33956128078.219353
+    "sol_price_usd": 58.08,
+    "sol_24h_change_pct": 9.248075744661733,
+    "sol_market_cap_usd": 34604808291.32985
   },
   "growth": {
     "tokenized_assets_note": "Tokenized equities volume is intentionally left source-pluggable; no reliable keyless canonical endpoint is assumed.",
@@ -122,6 +122,12 @@
       }
     ],
     "recent_simd_commits": [
+      {
+        "sha": "74c50984",
+        "date": "2026-12-17T16:24:34Z",
+        "message": "SIMD-0759: Typed Transaction Signers (#759)",
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/74c50984158b8fd7271cd4af95e274aa9b0e96e7"
+      },
       {
         "sha": "57104715",
         "date": "2026-12-11T19:41:21Z",
@@ -163,12 +169,6 @@
         "date": "2026-12-01T05:29:00Z",
         "message": "SIMD-0645: SVM JIT intrinsics sol_multi3 (#645)",
         "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/8ffed2dd3805c2e2f4809c499105bbdf93efbdcb"
-      },
-      {
-        "sha": "22864419",
-        "date": "2026-11-30T23:35:48Z",
-        "message": "SIMD-0743: Increase TxV1 Account Lock Limit to 128 (#743)",
-        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/22864419d5cd57ba9bea0a004cc0aeda91cec489"
       }
     ]
   },
@@ -177,7 +177,13 @@
       "level": "critical",
       "metric": "delinquent_pct",
       "message": "Validator delinquency is elevated",
-      "value": 6.44216691068814
+      "value": 6.588579795021962
+    },
+    {
+      "level": "info",
+      "metric": "sol_24h_change_pct",
+      "message": "SOL price moved sharply over 24h",
+      "value": 9.248075744661733
     }
   ]
 }\n
