@@ -1,28 +1,29 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T16:17:59Z",
+    "generated_at": "2026-12-18T21:11:10Z",
     "fixture": false,
     "schema_version": 1,
     "source_status": {
       "rpc": "ok",
       "defillama": "error",
       "market": "ok",
-      "development": "ok",
+      "development": "error",
       "news": "error"
     },
     "errors": {
       "defillama": "HTTPError: HTTP Error 400: Bad Request",
+      "development": "HTTPError: HTTP Error 403: rate limit exceeded",
       "news": "HTTPError: HTTP Error 429: Too Many Requests"
     }
   },
   "network": {
-    "slot": 483067442,
-    "block_height": 461069187,
+    "slot": 483148460,
+    "block_height": 461150190,
     "epoch": 1118,
-    "epoch_progress_pct": 21.16712962962963,
-    "avg_tps_12m": 2009.4652777777776,
-    "median_tps_12m": 2001.7666666666667,
-    "avg_slot_ms_12m": 216.9641956062991,
+    "epoch_progress_pct": 39.9212962962963,
+    "avg_tps_12m": 2009.336111111111,
+    "median_tps_12m": 1962.1916666666666,
+    "avg_slot_ms_12m": 216.915885907967,
     "active_validators": 640,
     "delinquent_validators": 44,
     "delinquent_pct": 6.432748538011696,
@@ -80,98 +81,20 @@
         "commission_pct": 5
       }
     ],
-    "circulating_supply_sol": 595707336.3970135,
-    "total_supply_sol": 639495755.9028343,
+    "circulating_supply_sol": 595703406.3723907,
+    "total_supply_sol": 639495656.4965717,
     "inflation_rate_pct": 3.506801335962887
   },
   "economics": {
-    "sol_price_usd": 56.09,
-    "sol_24h_change_pct": -2.0321963284365867,
-    "sol_market_cap_usd": 33398063850.876705
+    "sol_price_usd": 57.14,
+    "sol_24h_change_pct": -1.3586576029122877,
+    "sol_market_cap_usd": 34039761695.458805
   },
   "growth": {
     "tokenized_assets_note": "Tokenized equities volume is intentionally left source-pluggable; no reliable keyless canonical endpoint is assumed.",
     "daily_active_addresses": null
   },
-  "development": {
-    "agave_releases": [
-      {
-        "tag": "v4.5.1",
-        "published_at": "2026-12-16T16:07:38Z",
-        "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.1"
-      },
-      {
-        "tag": "v4.5.0",
-        "published_at": "2026-12-08T21:55:58Z",
-        "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.0"
-      },
-      {
-        "tag": "v5.0.0-alpha.2",
-        "published_at": "2026-12-08T14:53:34Z",
-        "url": "https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.2"
-      },
-      {
-        "tag": "v4.5.0-rc.1",
-        "published_at": "2026-11-27T18:56:05Z",
-        "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.1"
-      },
-      {
-        "tag": "v4.4.2",
-        "published_at": "2026-11-27T19:04:56Z",
-        "url": "https://github.com/anza-xyz/agave/releases/tag/v4.4.2"
-      }
-    ],
-    "recent_simd_commits": [
-      {
-        "sha": "a00e2e24",
-        "date": "2026-12-18T14:57:28Z",
-        "message": "amend 558: support multiple leaders (#767)",
-        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/a00e2e24029c81a2383fc142fb374971e25886be"
-      },
-      {
-        "sha": "74c50984",
-        "date": "2026-12-17T16:24:34Z",
-        "message": "SIMD-0759: Typed Transaction Signers (#759)",
-        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/74c50984158b8fd7271cd4af95e274aa9b0e96e7"
-      },
-      {
-        "sha": "57104715",
-        "date": "2026-12-11T19:41:21Z",
-        "message": "Amend SIMD-0701: remove epoch-keyed fields (#766)",
-        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/57104715aeb8cccb499fe70890acb5722bf25614"
-      },
-      {
-        "sha": "eff6ac98",
-        "date": "2026-12-11T16:53:55Z",
-        "message": "VoteStateV5: clarifications on when deserialization must fail (#746)",
-        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/eff6ac985142f973b12d1e378d9e04ac52553abb"
-      },
-      {
-        "sha": "1974773f",
-        "date": "2026-12-04T01:22:23Z",
-        "message": "SIMD-0676: On-Chain Epoch Stakes (#676)",
-        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/1974773ff2279699b534e41934248c40a1413bfa"
-      },
-      {
-        "sha": "84d9b495",
-        "date": "2026-12-01T21:26:23Z",
-        "message": "rewards: Use live block commission collector (#700)",
-        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/84d9b495da43121f6b140e7663e90006f0f15abb"
-      },
-      {
-        "sha": "9aff56d7",
-        "date": "2026-12-01T19:46:53Z",
-        "message": "VoteStateV5: updates to break dependency on SIMD-0674 (#740)",
-        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/9aff56d713f8599714ac091b660cd7c818872105"
-      },
-      {
-        "sha": "7ce5ed14",
-        "date": "2026-12-01T17:45:17Z",
-        "message": "SIMD-0741: Remove Transaction V0 (#741)",
-        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/7ce5ed14a177a1473cb64e897404b98fd4081c4b"
-      }
-    ]
-  },
+  "development": {},
   "anomalies": [
     {
       "level": "critical",
