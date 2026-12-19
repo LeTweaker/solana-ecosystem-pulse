@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T00:35:12Z",
+    "generated_at": "2026-12-19T06:20:31Z",
     "fixture": false,
     "schema_version": 1,
     "source_status": {
@@ -16,13 +16,13 @@
     }
   },
   "network": {
-    "slot": 483204819,
-    "block_height": 461206549,
+    "slot": 483300061,
+    "block_height": 461301778,
     "epoch": 1118,
-    "epoch_progress_pct": 52.96736111111111,
-    "avg_tps_12m": 1970.1402777777778,
-    "median_tps_12m": 1853.8583333333333,
-    "avg_slot_ms_12m": 216.09407557858268,
+    "epoch_progress_pct": 75.01412037037036,
+    "avg_tps_12m": 1405.5597222222223,
+    "median_tps_12m": 1375.8666666666668,
+    "avg_slot_ms_12m": 217.36815629710824,
     "active_validators": 640,
     "delinquent_validators": 44,
     "delinquent_pct": 6.432748538011696,
@@ -80,14 +80,14 @@
         "commission_pct": 5
       }
     ],
-    "circulating_supply_sol": 595703370.0400186,
-    "total_supply_sol": 639495591.034454,
+    "circulating_supply_sol": 595703278.8438653,
+    "total_supply_sol": 639495499.9391339,
     "inflation_rate_pct": 3.506801335962887
   },
   "economics": {
-    "sol_price_usd": 58.75,
-    "sol_24h_change_pct": 3.904500398154058,
-    "sol_market_cap_usd": 34997183253.97491
+    "sol_price_usd": 60.2,
+    "sol_24h_change_pct": 8.094526932767641,
+    "sol_market_cap_usd": 35850528151.31505
   },
   "growth": {
     "tokenized_assets_note": "Tokenized equities volume is intentionally left source-pluggable; no reliable keyless canonical endpoint is assumed.",
@@ -174,10 +174,22 @@
   },
   "anomalies": [
     {
+      "level": "warn",
+      "metric": "avg_tps_12m",
+      "message": "TPS is below configured floor",
+      "value": 1405.5597222222223
+    },
+    {
       "level": "critical",
       "metric": "delinquent_pct",
       "message": "Validator delinquency is elevated",
       "value": 6.432748538011696
+    },
+    {
+      "level": "info",
+      "metric": "sol_24h_change_pct",
+      "message": "SOL price moved sharply over 24h",
+      "value": 8.094526932767641
     }
   ]
 }\n
