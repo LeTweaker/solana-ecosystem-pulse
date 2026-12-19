@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T18:29:12Z",
+    "generated_at": "2026-12-19T22:13:48Z",
     "fixture": false,
     "schema_version": 1,
     "source_status": {
@@ -16,18 +16,18 @@
     }
   },
   "network": {
-    "slot": 483502098,
-    "block_height": 461503777,
+    "slot": 483564321,
+    "block_height": 461565978,
     "epoch": 1119,
-    "epoch_progress_pct": 21.781944444444445,
-    "avg_tps_12m": 1721.9347222222223,
-    "median_tps_12m": 1797.5333333333333,
-    "avg_slot_ms_12m": 216.9534083218078,
-    "active_validators": 636,
-    "delinquent_validators": 49,
-    "delinquent_pct": 7.153284671532846,
-    "active_stake_sol": 413242684.01631236,
-    "top10_stake_pct": 25.20613196328821,
+    "epoch_progress_pct": 36.18541666666667,
+    "avg_tps_12m": 1756.3972222222221,
+    "median_tps_12m": 1741.6333333333332,
+    "avg_slot_ms_12m": 216.12196788532523,
+    "active_validators": 637,
+    "delinquent_validators": 48,
+    "delinquent_pct": 7.007299270072993,
+    "active_stake_sol": 413242687.0154678,
+    "top10_stake_pct": 25.206131780351864,
     "top_validators": [
       {
         "identity": "AgasPtDaFpC1b9Zuj2xG5CzppnnySEE6F59Yk9KszXzZ",
@@ -80,14 +80,14 @@
         "commission_pct": 5
       }
     ],
-    "circulating_supply_sol": 595758396.1485854,
-    "total_supply_sol": 639556159.0078244,
+    "circulating_supply_sol": 595758332.6343877,
+    "total_supply_sol": 639556096.0411942,
     "inflation_rate_pct": 3.5052412894439033
   },
   "economics": {
-    "sol_price_usd": 59.53,
-    "sol_24h_change_pct": 3.2507222095852972,
-    "sol_market_cap_usd": 35464222871.460396
+    "sol_price_usd": 60.12,
+    "sol_24h_change_pct": 3.1864336524175836,
+    "sol_market_cap_usd": 35818324400.564255
   },
   "growth": {
     "tokenized_assets_note": "Tokenized equities volume is intentionally left source-pluggable; no reliable keyless canonical endpoint is assumed.",
@@ -177,7 +177,7 @@
       "level": "critical",
       "metric": "delinquent_pct",
       "message": "Validator delinquency is elevated",
-      "value": 7.153284671532846
+      "value": 7.007299270072993
     }
   ]
 }\n
