@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-20T06:27:49Z",
+    "generated_at": "2026-12-20T13:27:20Z",
     "fixture": false,
     "schema_version": 1,
     "source_status": {
@@ -16,18 +16,18 @@
     }
   },
   "network": {
-    "slot": 483701380,
-    "block_height": 461703026,
+    "slot": 483817846,
+    "block_height": 461819455,
     "epoch": 1119,
-    "epoch_progress_pct": 67.91203703703704,
-    "avg_tps_12m": 1141.5708333333334,
-    "median_tps_12m": 1105.825,
-    "avg_slot_ms_12m": 217.1003797464424,
-    "active_validators": 637,
-    "delinquent_validators": 48,
-    "delinquent_pct": 7.007299270072993,
-    "active_stake_sol": 413242687.0154678,
-    "top10_stake_pct": 25.206131780351864,
+    "epoch_progress_pct": 94.87175925925926,
+    "avg_tps_12m": 1358.1319444444446,
+    "median_tps_12m": 1340.7666666666667,
+    "avg_slot_ms_12m": 216.82688313446894,
+    "active_validators": 636,
+    "delinquent_validators": 49,
+    "delinquent_pct": 7.153284671532846,
+    "active_stake_sol": 413242684.01631236,
+    "top10_stake_pct": 25.20613196328821,
     "top_validators": [
       {
         "identity": "AgasPtDaFpC1b9Zuj2xG5CzppnnySEE6F59Yk9KszXzZ",
@@ -80,14 +80,14 @@
         "commission_pct": 5
       }
     ],
-    "circulating_supply_sol": 595858214.9223788,
-    "total_supply_sol": 639555981.2157639,
+    "circulating_supply_sol": 595858140.2029635,
+    "total_supply_sol": 639555906.4963486,
     "inflation_rate_pct": 3.5052412894439033
   },
   "economics": {
-    "sol_price_usd": 59.45,
-    "sol_24h_change_pct": -0.9531115029194416,
-    "sol_market_cap_usd": 35431737301.54404
+    "sol_price_usd": 61.02,
+    "sol_24h_change_pct": 1.4992130742775733,
+    "sol_market_cap_usd": 36356363697.174835
   },
   "growth": {
     "tokenized_assets_note": "Tokenized equities volume is intentionally left source-pluggable; no reliable keyless canonical endpoint is assumed.",
@@ -177,13 +177,13 @@
       "level": "warn",
       "metric": "avg_tps_12m",
       "message": "TPS is below configured floor",
-      "value": 1141.5708333333334
+      "value": 1358.1319444444446
     },
     {
       "level": "critical",
       "metric": "delinquent_pct",
       "message": "Validator delinquency is elevated",
-      "value": 7.007299270072993
+      "value": 7.153284671532846
     }
   ]
 }\n
