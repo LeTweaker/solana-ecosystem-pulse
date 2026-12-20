@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-20T01:04:40Z",
+    "generated_at": "2026-12-20T06:27:49Z",
     "fixture": false,
     "schema_version": 1,
     "source_status": {
@@ -16,13 +16,13 @@
     }
   },
   "network": {
-    "slot": 483611714,
-    "block_height": 461613365,
+    "slot": 483701380,
+    "block_height": 461703026,
     "epoch": 1119,
-    "epoch_progress_pct": 47.15601851851852,
-    "avg_tps_12m": 1427.6805555555557,
-    "median_tps_12m": 1430.6083333333333,
-    "avg_slot_ms_12m": 215.84901123577185,
+    "epoch_progress_pct": 67.91203703703704,
+    "avg_tps_12m": 1141.5708333333334,
+    "median_tps_12m": 1105.825,
+    "avg_slot_ms_12m": 217.1003797464424,
     "active_validators": 637,
     "delinquent_validators": 48,
     "delinquent_pct": 7.007299270072993,
@@ -80,14 +80,14 @@
         "commission_pct": 5
       }
     ],
-    "circulating_supply_sol": 595858286.296426,
-    "total_supply_sol": 639556051.1661615,
+    "circulating_supply_sol": 595858214.9223788,
+    "total_supply_sol": 639555981.2157639,
     "inflation_rate_pct": 3.5052412894439033
   },
   "economics": {
-    "sol_price_usd": 60.21,
-    "sol_24h_change_pct": 2.20285857640573,
-    "sol_market_cap_usd": 35875444933.82344
+    "sol_price_usd": 59.45,
+    "sol_24h_change_pct": -0.9531115029194416,
+    "sol_market_cap_usd": 35431737301.54404
   },
   "growth": {
     "tokenized_assets_note": "Tokenized equities volume is intentionally left source-pluggable; no reliable keyless canonical endpoint is assumed.",
@@ -177,7 +177,7 @@
       "level": "warn",
       "metric": "avg_tps_12m",
       "message": "TPS is below configured floor",
-      "value": 1427.6805555555557
+      "value": 1141.5708333333334
     },
     {
       "level": "critical",
