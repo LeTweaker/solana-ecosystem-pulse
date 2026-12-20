@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-20T18:29:44Z",
+    "generated_at": "2026-12-20T22:28:30Z",
     "fixture": false,
     "schema_version": 1,
     "source_status": {
@@ -16,13 +16,13 @@
     }
   },
   "network": {
-    "slot": 483901658,
-    "block_height": 461903251,
+    "slot": 483967808,
+    "block_height": 461969385,
     "epoch": 1120,
-    "epoch_progress_pct": 14.272685185185185,
-    "avg_tps_12m": 1546.5458333333333,
-    "median_tps_12m": 1555.725,
-    "avg_slot_ms_12m": 217.2767442999093,
+    "epoch_progress_pct": 29.585185185185185,
+    "avg_tps_12m": 1417.6180555555557,
+    "median_tps_12m": 1395.7916666666665,
+    "avg_slot_ms_12m": 216.3758966352017,
     "active_validators": 641,
     "delinquent_validators": 46,
     "delinquent_pct": 6.695778748180495,
@@ -80,14 +80,14 @@
         "commission_pct": 5
       }
     ],
-    "circulating_supply_sol": 595913354.7568485,
-    "total_supply_sol": 639616669.0106905,
+    "circulating_supply_sol": 595913288.1725129,
+    "total_supply_sol": 639616603.1795728,
     "inflation_rate_pct": 3.503681936932053
   },
   "economics": {
-    "sol_price_usd": 60.02,
-    "sol_24h_change_pct": 0.7402685091520647,
-    "sol_market_cap_usd": 35760166400.065674
+    "sol_price_usd": 59.53,
+    "sol_24h_change_pct": -1.0143269980643415,
+    "sol_market_cap_usd": 35480905397.55544
   },
   "growth": {
     "tokenized_assets_note": "Tokenized equities volume is intentionally left source-pluggable; no reliable keyless canonical endpoint is assumed.",
@@ -122,6 +122,12 @@
       }
     ],
     "recent_simd_commits": [
+      {
+        "sha": "4197d41d",
+        "date": "2026-12-20T19:37:37Z",
+        "message": "Amend SIMD-0676 to omit historical vote and root slots (#768)",
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/4197d41dd8c1b208cdcedf227f5db884e097d567"
+      },
       {
         "sha": "a00e2e24",
         "date": "2026-12-18T14:57:28Z",
@@ -163,16 +169,16 @@
         "date": "2026-12-01T19:46:53Z",
         "message": "VoteStateV5: updates to break dependency on SIMD-0674 (#740)",
         "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/9aff56d713f8599714ac091b660cd7c818872105"
-      },
-      {
-        "sha": "7ce5ed14",
-        "date": "2026-12-01T17:45:17Z",
-        "message": "SIMD-0741: Remove Transaction V0 (#741)",
-        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/7ce5ed14a177a1473cb64e897404b98fd4081c4b"
       }
     ]
   },
   "anomalies": [
+    {
+      "level": "warn",
+      "metric": "avg_tps_12m",
+      "message": "TPS is below configured floor",
+      "value": 1417.6180555555557
+    },
     {
       "level": "critical",
       "metric": "delinquent_pct",
