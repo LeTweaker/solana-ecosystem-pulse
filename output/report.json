@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T01:30:03Z",
+    "generated_at": "2026-12-22T09:00:11Z",
     "fixture": false,
     "schema_version": 1,
     "source_status": {
@@ -16,18 +16,18 @@
     }
   },
   "network": {
-    "slot": 484417355,
-    "block_height": 462418742,
+    "slot": 484542227,
+    "block_height": 462543582,
     "epoch": 1121,
-    "epoch_progress_pct": 33.64699074074074,
-    "avg_tps_12m": 1800.8472222222224,
-    "median_tps_12m": 1728.5416666666665,
-    "avg_slot_ms_12m": 217.09538543981554,
-    "active_validators": 641,
-    "delinquent_validators": 47,
-    "delinquent_pct": 6.8313953488372094,
-    "active_stake_sol": 413479939.0875491,
-    "top10_stake_pct": 25.217047765088413,
+    "epoch_progress_pct": 62.5525462962963,
+    "avg_tps_12m": 1396.6097222222222,
+    "median_tps_12m": 1352.475,
+    "avg_slot_ms_12m": 216.69359641774633,
+    "active_validators": 640,
+    "delinquent_validators": 48,
+    "delinquent_pct": 6.976744186046512,
+    "active_stake_sol": 413479936.08839375,
+    "top10_stake_pct": 25.21704794799897,
     "top_validators": [
       {
         "identity": "AgasPtDaFpC1b9Zuj2xG5CzppnnySEE6F59Yk9KszXzZ",
@@ -80,14 +80,14 @@
         "commission_pct": 5
       }
     ],
-    "circulating_supply_sol": 595968115.420352,
-    "total_supply_sol": 639676957.2483755,
+    "circulating_supply_sol": 595968009.6557939,
+    "total_supply_sol": 639676851.6690223,
     "inflation_rate_pct": 3.5021232781185985
   },
   "economics": {
-    "sol_price_usd": 57.54,
-    "sol_24h_change_pct": -1.9870814555530965,
-    "sol_market_cap_usd": 34294384475.50872
+    "sol_price_usd": 57.58,
+    "sol_24h_change_pct": -0.9065965945600546,
+    "sol_market_cap_usd": 34312174967.784767
   },
   "growth": {
     "tokenized_assets_note": "Tokenized equities volume is intentionally left source-pluggable; no reliable keyless canonical endpoint is assumed.",
@@ -95,6 +95,11 @@
   },
   "development": {
     "agave_releases": [
+      {
+        "tag": "v4.5.2",
+        "published_at": "2026-12-22T06:35:41Z",
+        "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.2"
+      },
       {
         "tag": "v4.5.1",
         "published_at": "2026-12-16T16:07:38Z",
@@ -114,11 +119,6 @@
         "tag": "v4.5.0-rc.1",
         "published_at": "2026-11-27T18:56:05Z",
         "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.1"
-      },
-      {
-        "tag": "v4.4.2",
-        "published_at": "2026-11-27T19:04:56Z",
-        "url": "https://github.com/anza-xyz/agave/releases/tag/v4.4.2"
       }
     ],
     "recent_simd_commits": [
@@ -174,10 +174,16 @@
   },
   "anomalies": [
     {
+      "level": "warn",
+      "metric": "avg_tps_12m",
+      "message": "TPS is below configured floor",
+      "value": 1396.6097222222222
+    },
+    {
       "level": "critical",
       "metric": "delinquent_pct",
       "message": "Validator delinquency is elevated",
-      "value": 6.8313953488372094
+      "value": 6.976744186046512
     }
   ]
 }\n
