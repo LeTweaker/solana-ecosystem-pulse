@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T16:52:22Z",
+    "generated_at": "2026-12-22T22:02:57Z",
     "fixture": false,
     "schema_version": 1,
     "source_status": {
@@ -16,78 +16,78 @@
     }
   },
   "network": {
-    "slot": 484672918,
-    "block_height": 462674240,
-    "epoch": 1121,
-    "epoch_progress_pct": 92.80509259259259,
-    "avg_tps_12m": 1923.9305555555557,
-    "median_tps_12m": 1849.1583333333333,
-    "avg_slot_ms_12m": 217.3642413003304,
+    "slot": 484758785,
+    "block_height": 462760098,
+    "epoch": 1122,
+    "epoch_progress_pct": 12.681712962962964,
+    "avg_tps_12m": 2523.648611111111,
+    "median_tps_12m": 2454.008333333333,
+    "avg_slot_ms_12m": 216.36913390753475,
     "active_validators": 641,
-    "delinquent_validators": 47,
-    "delinquent_pct": 6.8313953488372094,
-    "active_stake_sol": 413479939.0875491,
-    "top10_stake_pct": 25.217047765088413,
+    "delinquent_validators": 49,
+    "delinquent_pct": 7.101449275362318,
+    "active_stake_sol": 416168212.59409887,
+    "top10_stake_pct": 25.03429890175687,
     "top_validators": [
       {
         "identity": "AgasPtDaFpC1b9Zuj2xG5CzppnnySEE6F59Yk9KszXzZ",
-        "stake_sol": 16705804.370451123,
+        "stake_sol": 16724183.0655229,
         "commission_pct": 7
       },
       {
         "identity": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
-        "stake_sol": 16293659.34434942,
+        "stake_sol": 16297726.986845428,
         "commission_pct": 0
       },
       {
         "identity": "DRpbCBMxVnDK7maPM5tGv6MvB3v1sRMC86PZ8okm21hy",
-        "stake_sol": 11068163.91734978,
+        "stake_sol": 11071957.040066076,
         "commission_pct": 0
       },
       {
         "identity": "7jtWrBuj9k2E5RnoHGWSBosBwqwjZMvEnhe9qGLJdhT4",
-        "stake_sol": 10432150.952115336,
+        "stake_sol": 10439982.947986787,
         "commission_pct": 10
       },
       {
         "identity": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
-        "stake_sol": 9988495.794614844,
+        "stake_sol": 9876489.362568555,
         "commission_pct": 0
       },
       {
         "identity": "E8fRwe9kbkZLYVMq218BAD5fuTqQQe2ukr97cDSwbNTE",
-        "stake_sol": 9239144.917758023,
+        "stake_sol": 9256642.442371136,
         "commission_pct": 7
       },
       {
         "identity": "JUPiTERkf97eKN222JwY7bkpWuJnwqKtT44fsbJfhkr",
-        "stake_sol": 8932400.494784523,
+        "stake_sol": 8918133.13164365,
         "commission_pct": 5
       },
       {
         "identity": "EvnRmnMrd69kFdbLMxWkTn1icZ7DCceRhvmb2SJXqDo4",
-        "stake_sol": 8104878.635374279,
+        "stake_sol": 8112295.935422161,
         "commission_pct": 7
       },
       {
         "identity": "Awes4Tr6TX8JDzEhCZY2QVNimT6iD1zWHzf1vNyGvpLM",
-        "stake_sol": 6939400.69531398,
+        "stake_sol": 6942384.34505954,
         "commission_pct": 0
       },
       {
         "identity": "5pPRHniefFjkiaArbGX3Y8NUysJmQ9tMZg3FrFGwHzSm",
-        "stake_sol": 6563334.616654431,
+        "stake_sol": 6544999.017419457,
         "commission_pct": 5
       }
     ],
-    "circulating_supply_sol": 595967878.2453325,
-    "total_supply_sol": 639676720.2768002,
-    "inflation_rate_pct": 3.5021232781185985
+    "circulating_supply_sol": 596472891.4610399,
+    "total_supply_sol": 639737343.2672703,
+    "inflation_rate_pct": 3.5005653126949374
   },
   "economics": {
-    "sol_price_usd": 57.46,
-    "sol_24h_change_pct": -0.4019060762189363,
-    "sol_market_cap_usd": 34245143898.024963
+    "sol_price_usd": 61.1,
+    "sol_24h_change_pct": 6.045870066977354,
+    "sol_market_cap_usd": 36420209919.92896
   },
   "growth": {
     "tokenized_assets_note": "Tokenized equities volume is intentionally left source-pluggable; no reliable keyless canonical endpoint is assumed.",
@@ -122,6 +122,12 @@
       }
     ],
     "recent_simd_commits": [
+      {
+        "sha": "5000a473",
+        "date": "2026-12-22T19:32:49Z",
+        "message": "SIMD-0723: Remove Durable Nonces (#723)",
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/5000a473311a39a67fca8f40427b2b9c5d3ef328"
+      },
       {
         "sha": "a4351248",
         "date": "2026-12-21T15:56:18Z",
@@ -163,12 +169,6 @@
         "date": "2026-12-11T16:53:55Z",
         "message": "VoteStateV5: clarifications on when deserialization must fail (#746)",
         "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/eff6ac985142f973b12d1e378d9e04ac52553abb"
-      },
-      {
-        "sha": "1974773f",
-        "date": "2026-12-04T01:22:23Z",
-        "message": "SIMD-0676: On-Chain Epoch Stakes (#676)",
-        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/1974773ff2279699b534e41934248c40a1413bfa"
       }
     ]
   },
@@ -177,7 +177,7 @@
       "level": "critical",
       "metric": "delinquent_pct",
       "message": "Validator delinquency is elevated",
-      "value": 6.8313953488372094
+      "value": 7.101449275362318
     }
   ]
 }\n
