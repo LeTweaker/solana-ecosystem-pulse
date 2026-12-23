@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T10:13:59Z",
+    "generated_at": "2026-12-23T17:25:30Z",
     "fixture": false,
     "schema_version": 1,
     "source_status": {
@@ -16,13 +16,13 @@
     }
   },
   "network": {
-    "slot": 484961394,
-    "block_height": 462962687,
+    "slot": 485081121,
+    "block_height": 463082354,
     "epoch": 1122,
-    "epoch_progress_pct": 59.581944444444446,
-    "avg_tps_12m": 1171.9652777777778,
-    "median_tps_12m": 1138.4833333333331,
-    "avg_slot_ms_12m": 216.90485607125444,
+    "epoch_progress_pct": 87.29652777777778,
+    "avg_tps_12m": 2509.5847222222224,
+    "median_tps_12m": 2403.775,
+    "avg_slot_ms_12m": 216.6622501361176,
     "active_validators": 641,
     "delinquent_validators": 49,
     "delinquent_pct": 7.101449275362318,
@@ -80,14 +80,14 @@
         "commission_pct": 5
       }
     ],
-    "circulating_supply_sol": 596472691.1915994,
-    "total_supply_sol": 639737143.65902,
+    "circulating_supply_sol": 596472569.0461777,
+    "total_supply_sol": 639737021.7411755,
     "inflation_rate_pct": 3.5005653126949374
   },
   "economics": {
-    "sol_price_usd": 59.15,
-    "sol_24h_change_pct": 3.1185962004227976,
-    "sol_market_cap_usd": 35296806353.77992
+    "sol_price_usd": 58.81,
+    "sol_24h_change_pct": 3.060589438556968,
+    "sol_market_cap_usd": 35075749078.921936
   },
   "growth": {
     "tokenized_assets_note": "Tokenized equities volume is intentionally left source-pluggable; no reliable keyless canonical endpoint is assumed.",
@@ -122,6 +122,12 @@
       }
     ],
     "recent_simd_commits": [
+      {
+        "sha": "22a89cbd",
+        "date": "2026-12-23T16:07:37Z",
+        "message": "SIMD 0772: Post Quantum Consensus Safety (#772)",
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/22a89cbdb526db9f08ec05e5cc3f813ade5e5568"
+      },
       {
         "sha": "2a456ae2",
         "date": "2026-12-23T07:36:48Z",
@@ -163,22 +169,10 @@
         "date": "2026-12-17T16:24:34Z",
         "message": "SIMD-0759: Typed Transaction Signers (#759)",
         "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/74c50984158b8fd7271cd4af95e274aa9b0e96e7"
-      },
-      {
-        "sha": "57104715",
-        "date": "2026-12-11T19:41:21Z",
-        "message": "Amend SIMD-0701: remove epoch-keyed fields (#766)",
-        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/57104715aeb8cccb499fe70890acb5722bf25614"
       }
     ]
   },
   "anomalies": [
-    {
-      "level": "warn",
-      "metric": "avg_tps_12m",
-      "message": "TPS is below configured floor",
-      "value": 1171.9652777777778
-    },
     {
       "level": "critical",
       "metric": "delinquent_pct",
