@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T02:28:11Z",
+    "generated_at": "2026-12-23T10:13:59Z",
     "fixture": false,
     "schema_version": 1,
     "source_status": {
@@ -16,13 +16,13 @@
     }
   },
   "network": {
-    "slot": 484832175,
-    "block_height": 462833480,
+    "slot": 484961394,
+    "block_height": 462962687,
     "epoch": 1122,
-    "epoch_progress_pct": 29.67013888888889,
-    "avg_tps_12m": 1843.638888888889,
-    "median_tps_12m": 1713.3,
-    "avg_slot_ms_12m": 218.40171809199214,
+    "epoch_progress_pct": 59.581944444444446,
+    "avg_tps_12m": 1171.9652777777778,
+    "median_tps_12m": 1138.4833333333331,
+    "avg_slot_ms_12m": 216.90485607125444,
     "active_validators": 641,
     "delinquent_validators": 49,
     "delinquent_pct": 7.101449275362318,
@@ -80,14 +80,14 @@
         "commission_pct": 5
       }
     ],
-    "circulating_supply_sol": 596472807.914606,
-    "total_supply_sol": 639737259.7335776,
+    "circulating_supply_sol": 596472691.1915994,
+    "total_supply_sol": 639737143.65902,
     "inflation_rate_pct": 3.5005653126949374
   },
   "economics": {
-    "sol_price_usd": 58.29,
-    "sol_24h_change_pct": 0.9705639334897502,
-    "sol_market_cap_usd": 34780735408.802505
+    "sol_price_usd": 59.15,
+    "sol_24h_change_pct": 3.1185962004227976,
+    "sol_market_cap_usd": 35296806353.77992
   },
   "growth": {
     "tokenized_assets_note": "Tokenized equities volume is intentionally left source-pluggable; no reliable keyless canonical endpoint is assumed.",
@@ -95,6 +95,11 @@
   },
   "development": {
     "agave_releases": [
+      {
+        "tag": "v5.0.0-beta.0",
+        "published_at": "2026-12-23T03:12:18Z",
+        "url": "https://github.com/anza-xyz/agave/releases/tag/v5.0.0-beta.0"
+      },
       {
         "tag": "v4.5.2",
         "published_at": "2026-12-22T06:35:41Z",
@@ -114,14 +119,15 @@
         "tag": "v5.0.0-alpha.2",
         "published_at": "2026-12-08T14:53:34Z",
         "url": "https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.2"
-      },
-      {
-        "tag": "v4.5.0-rc.1",
-        "published_at": "2026-11-27T18:56:05Z",
-        "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.1"
       }
     ],
     "recent_simd_commits": [
+      {
+        "sha": "2a456ae2",
+        "date": "2026-12-23T07:36:48Z",
+        "message": "SIMD-0674: Validator Location Registration (#674)",
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/2a456ae23ad34c6e5855b9548a8646a3af6ea822"
+      },
       {
         "sha": "5000a473",
         "date": "2026-12-22T19:32:49Z",
@@ -163,16 +169,16 @@
         "date": "2026-12-11T19:41:21Z",
         "message": "Amend SIMD-0701: remove epoch-keyed fields (#766)",
         "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/57104715aeb8cccb499fe70890acb5722bf25614"
-      },
-      {
-        "sha": "eff6ac98",
-        "date": "2026-12-11T16:53:55Z",
-        "message": "VoteStateV5: clarifications on when deserialization must fail (#746)",
-        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/eff6ac985142f973b12d1e378d9e04ac52553abb"
       }
     ]
   },
   "anomalies": [
+    {
+      "level": "warn",
+      "metric": "avg_tps_12m",
+      "message": "TPS is below configured floor",
+      "value": 1171.9652777777778
+    },
     {
       "level": "critical",
       "metric": "delinquent_pct",
