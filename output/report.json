@@ -1,29 +1,28 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T11:35:44Z",
+    "generated_at": "2026-12-24T18:49:55Z",
     "fixture": false,
     "schema_version": 1,
     "source_status": {
       "rpc": "ok",
       "defillama": "error",
       "market": "ok",
-      "development": "error",
+      "development": "ok",
       "news": "error"
     },
     "errors": {
       "defillama": "HTTPError: HTTP Error 400: Bad Request",
-      "development": "HTTPError: HTTP Error 403: rate limit exceeded",
       "news": "HTTPError: HTTP Error 429: Too Many Requests"
     }
   },
   "network": {
-    "slot": 485383657,
-    "block_height": 463384404,
+    "slot": 485503447,
+    "block_height": 463504192,
     "epoch": 1123,
-    "epoch_progress_pct": 57.32800925925926,
-    "avg_tps_12m": 1408.4680555555558,
-    "median_tps_12m": 1273.2,
-    "avg_slot_ms_12m": 215.72533429579187,
+    "epoch_progress_pct": 85.05717592592593,
+    "avg_tps_12m": 1819.7277777777779,
+    "median_tps_12m": 1699.8000000000002,
+    "avg_slot_ms_12m": 217.2103725100951,
     "active_validators": 641,
     "delinquent_validators": 49,
     "delinquent_pct": 7.101449275362318,
@@ -81,27 +80,99 @@
         "commission_pct": 5
       }
     ],
-    "circulating_supply_sol": 596527559.6180032,
-    "total_supply_sol": 639797450.2757887,
+    "circulating_supply_sol": 596527431.5974427,
+    "total_supply_sol": 639797323.2217435,
     "inflation_rate_pct": 3.499008040352606
   },
   "economics": {
-    "sol_price_usd": 60.34,
-    "sol_24h_change_pct": 2.4766875824539687,
-    "sol_market_cap_usd": 35997220500.61178
+    "sol_price_usd": 59.98,
+    "sol_24h_change_pct": 0.7059469373449332,
+    "sol_market_cap_usd": 35781168063.830574
   },
   "growth": {
     "tokenized_assets_note": "Tokenized equities volume is intentionally left source-pluggable; no reliable keyless canonical endpoint is assumed.",
     "daily_active_addresses": null
   },
-  "development": {},
+  "development": {
+    "agave_releases": [
+      {
+        "tag": "v5.0.0-beta.0",
+        "published_at": "2026-12-23T03:12:18Z",
+        "url": "https://github.com/anza-xyz/agave/releases/tag/v5.0.0-beta.0"
+      },
+      {
+        "tag": "v4.5.2",
+        "published_at": "2026-12-22T06:35:41Z",
+        "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.2"
+      },
+      {
+        "tag": "v4.5.1",
+        "published_at": "2026-12-16T16:07:38Z",
+        "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.1"
+      },
+      {
+        "tag": "v4.5.0",
+        "published_at": "2026-12-08T21:55:58Z",
+        "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.0"
+      },
+      {
+        "tag": "v5.0.0-alpha.2",
+        "published_at": "2026-12-08T14:53:34Z",
+        "url": "https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.2"
+      }
+    ],
+    "recent_simd_commits": [
+      {
+        "sha": "eeeeb966",
+        "date": "2026-12-23T17:43:55Z",
+        "message": "Clarify v5 commission selection in SIMD-0676 (#790)",
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/eeeeb966deb9169b19a81cb03368b981b8d1cb31"
+      },
+      {
+        "sha": "22a89cbd",
+        "date": "2026-12-23T16:07:37Z",
+        "message": "SIMD 0772: Post Quantum Consensus Safety (#772)",
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/22a89cbdb526db9f08ec05e5cc3f813ade5e5568"
+      },
+      {
+        "sha": "2a456ae2",
+        "date": "2026-12-23T07:36:48Z",
+        "message": "SIMD-0674: Validator Location Registration (#674)",
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/2a456ae23ad34c6e5855b9548a8646a3af6ea822"
+      },
+      {
+        "sha": "5000a473",
+        "date": "2026-12-22T19:32:49Z",
+        "message": "SIMD-0723: Remove Durable Nonces (#723)",
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/5000a473311a39a67fca8f40427b2b9c5d3ef328"
+      },
+      {
+        "sha": "a4351248",
+        "date": "2026-12-21T15:56:18Z",
+        "message": "Amend SIMD-0326: define BLS signer indices (#727)",
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/a435124815635364ed9ee91cafc79663afa9c9d1"
+      },
+      {
+        "sha": "570f1a58",
+        "date": "2026-12-21T15:45:08Z",
+        "message": "Correct the SIMD-0558 leader lookup reference in SIMD-0676 (#777)",
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/570f1a5888618dffec3ff32f63a70cfb4706fbc3"
+      },
+      {
+        "sha": "4197d41d",
+        "date": "2026-12-20T19:37:37Z",
+        "message": "Amend SIMD-0676 to omit historical vote and root slots (#768)",
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/4197d41dd8c1b208cdcedf227f5db884e097d567"
+      },
+      {
+        "sha": "a00e2e24",
+        "date": "2026-12-18T14:57:28Z",
+        "message": "amend 558: support multiple leaders (#767)",
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/a00e2e24029c81a2383fc142fb374971e25886be"
+      }
+    ]
+  },
   "anomalies": [
-    {
-      "level": "warn",
-      "metric": "avg_tps_12m",
-      "message": "TPS is below configured floor",
-      "value": 1408.4680555555558
-    },
     {
       "level": "critical",
       "metric": "delinquent_pct",
