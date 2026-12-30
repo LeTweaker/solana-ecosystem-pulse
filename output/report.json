@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-30T16:13:08Z",
+    "generated_at": "2026-12-30T22:11:36Z",
     "fixture": false,
     "schema_version": 1,
     "source_status": {
@@ -16,18 +16,18 @@
     }
   },
   "network": {
-    "slot": 487856596,
-    "block_height": 465855435,
+    "slot": 487955934,
+    "block_height": 465954686,
     "epoch": 1129,
-    "epoch_progress_pct": 29.767592592592592,
-    "avg_tps_12m": 2808.4208333333336,
-    "median_tps_12m": 2765.65,
-    "avg_slot_ms_12m": 218.13078740766124,
-    "active_validators": 637,
-    "delinquent_validators": 56,
-    "delinquent_pct": 8.080808080808081,
-    "active_stake_sol": 417008872.21116674,
-    "top10_stake_pct": 25.275115946543348,
+    "epoch_progress_pct": 52.7625,
+    "avg_tps_12m": 2949.2374999999997,
+    "median_tps_12m": 2921.7333333333336,
+    "avg_slot_ms_12m": 216.95772082188205,
+    "active_validators": 635,
+    "delinquent_validators": 58,
+    "delinquent_pct": 8.369408369408369,
+    "active_stake_sol": 414911841.26049817,
+    "top10_stake_pct": 25.402860433807476,
     "top_validators": [
       {
         "identity": "AgasPtDaFpC1b9Zuj2xG5CzppnnySEE6F59Yk9KszXzZ",
@@ -80,14 +80,14 @@
         "commission_pct": 5
       }
     ],
-    "circulating_supply_sol": 596855701.3687222,
-    "total_supply_sol": 640158236.2344218,
+    "circulating_supply_sol": 596851854.4330297,
+    "total_supply_sol": 640158063.3371407,
     "inflation_rate_pct": 3.4896789437498876
   },
   "economics": {
-    "sol_price_usd": 59.73,
-    "sol_24h_change_pct": 0.6921119851623007,
-    "sol_market_cap_usd": 35688259325.62287
+    "sol_price_usd": 59.38,
+    "sol_24h_change_pct": 0.08381630176309081,
+    "sol_market_cap_usd": 35444708066.25134
   },
   "growth": {
     "tokenized_assets_note": "Tokenized equities volume is intentionally left source-pluggable; no reliable keyless canonical endpoint is assumed.",
@@ -177,7 +177,7 @@
       "level": "critical",
       "metric": "delinquent_pct",
       "message": "Validator delinquency is elevated",
-      "value": 8.080808080808081
+      "value": 8.369408369408369
     }
   ]
 }\n
