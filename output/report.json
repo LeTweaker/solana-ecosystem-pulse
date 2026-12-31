@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T02:48:03Z",
+    "generated_at": "2026-12-31T11:07:15Z",
     "fixture": false,
     "schema_version": 1,
     "source_status": {
@@ -16,78 +16,78 @@
     }
   },
   "network": {
-    "slot": 488032576,
-    "block_height": 466031271,
-    "epoch": 1129,
-    "epoch_progress_pct": 70.5037037037037,
-    "avg_tps_12m": 2620.8027777777775,
-    "median_tps_12m": 2646.383333333333,
-    "avg_slot_ms_12m": 217.92982950524808,
+    "slot": 488171185,
+    "block_height": 466169827,
+    "epoch": 1130,
+    "epoch_progress_pct": 2.5891203703703702,
+    "avg_tps_12m": 2171.3347222222224,
+    "median_tps_12m": 2200.6416666666664,
+    "avg_slot_ms_12m": 215.20701865186882,
     "active_validators": 637,
     "delinquent_validators": 56,
     "delinquent_pct": 8.080808080808081,
-    "active_stake_sol": 417008872.21116674,
-    "top10_stake_pct": 25.275115946543348,
+    "active_stake_sol": 416386182.3643747,
+    "top10_stake_pct": 25.267763561609843,
     "top_validators": [
       {
         "identity": "AgasPtDaFpC1b9Zuj2xG5CzppnnySEE6F59Yk9KszXzZ",
-        "stake_sol": 17255459.70382054,
+        "stake_sol": 17295941.513641696,
         "commission_pct": 7
       },
       {
         "identity": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
-        "stake_sol": 16295536.526661932,
+        "stake_sol": 16157163.50167667,
         "commission_pct": 0
       },
       {
         "identity": "DRpbCBMxVnDK7maPM5tGv6MvB3v1sRMC86PZ8okm21hy",
-        "stake_sol": 11624551.30275594,
+        "stake_sol": 11533974.435769035,
         "commission_pct": 0
       },
       {
         "identity": "7jtWrBuj9k2E5RnoHGWSBosBwqwjZMvEnhe9qGLJdhT4",
-        "stake_sol": 10514096.973578164,
+        "stake_sol": 10440317.139579564,
         "commission_pct": 10
       },
       {
         "identity": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
-        "stake_sol": 9891074.773347175,
+        "stake_sol": 9892609.06817324,
         "commission_pct": 0
       },
       {
         "identity": "E8fRwe9kbkZLYVMq218BAD5fuTqQQe2ukr97cDSwbNTE",
-        "stake_sol": 9178527.366836196,
+        "stake_sol": 9207545.884647936,
         "commission_pct": 7
       },
       {
         "identity": "JUPiTERkf97eKN222JwY7bkpWuJnwqKtT44fsbJfhkr",
-        "stake_sol": 8907104.772464804,
+        "stake_sol": 8909569.968314035,
         "commission_pct": 5
       },
       {
         "identity": "EverP5wPy5vUadUm9FFrw8LQJFMjNXnqvYuvzeFzTLDT",
-        "stake_sol": 8165665.7819817,
+        "stake_sol": 8202424.140052523,
         "commission_pct": 7
       },
       {
         "identity": "Awes4Tr6TX8JDzEhCZY2QVNimT6iD1zWHzf1vNyGvpLM",
-        "stake_sol": 6956577.149788163,
+        "stake_sol": 6957717.898354449,
         "commission_pct": 0
       },
       {
         "identity": "5pPRHniefFjkiaArbGX3Y8NUysJmQ9tMZg3FrFGwHzSm",
-        "stake_sol": 6610881.607510557,
+        "stake_sol": 6614212.512834633,
         "commission_pct": 5
       }
     ],
-    "circulating_supply_sol": 596851729.6449289,
-    "total_supply_sol": 640157939.5673957,
-    "inflation_rate_pct": 3.4896789437498876
+    "circulating_supply_sol": 596906789.9865953,
+    "total_supply_sol": 640218303.2320851,
+    "inflation_rate_pct": 3.488126514351411
   },
   "economics": {
-    "sol_price_usd": 61.33,
-    "sol_24h_change_pct": 3.664804312611573,
-    "sol_market_cap_usd": 36602541743.31479
+    "sol_price_usd": 60.72,
+    "sol_24h_change_pct": 0.639737280794546,
+    "sol_market_cap_usd": 36245182357.724106
   },
   "growth": {
     "tokenized_assets_note": "Tokenized equities volume is intentionally left source-pluggable; no reliable keyless canonical endpoint is assumed.",
