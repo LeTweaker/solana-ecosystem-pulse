@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2027-01-01T00:44:58Z",
+    "generated_at": "2027-01-01T08:27:53Z",
     "fixture": false,
     "schema_version": 1,
     "source_status": {
@@ -16,18 +16,18 @@
     }
   },
   "network": {
-    "slot": 488397939,
-    "block_height": 466396499,
+    "slot": 488526442,
+    "block_height": 466524934,
     "epoch": 1130,
-    "epoch_progress_pct": 55.078472222222224,
-    "avg_tps_12m": 2657.140277777778,
-    "median_tps_12m": 2501.2666666666664,
-    "avg_slot_ms_12m": 215.59731771600096,
-    "active_validators": 636,
-    "delinquent_validators": 57,
-    "delinquent_pct": 8.225108225108226,
-    "active_stake_sol": 416316091.4859535,
-    "top10_stake_pct": 25.272017636290094,
+    "epoch_progress_pct": 84.82453703703703,
+    "avg_tps_12m": 1661.9430555555555,
+    "median_tps_12m": 1645.5,
+    "avg_slot_ms_12m": 215.67589525822225,
+    "active_validators": 637,
+    "delinquent_validators": 56,
+    "delinquent_pct": 8.080808080808081,
+    "active_stake_sol": 416386182.3643747,
+    "top10_stake_pct": 25.267763561609843,
     "top_validators": [
       {
         "identity": "AgasPtDaFpC1b9Zuj2xG5CzppnnySEE6F59Yk9KszXzZ",
@@ -80,14 +80,14 @@
         "commission_pct": 5
       }
     ],
-    "circulating_supply_sol": 596945702.7395129,
-    "total_supply_sol": 640217970.2371867,
+    "circulating_supply_sol": 596945304.1072363,
+    "total_supply_sol": 640217822.7594764,
     "inflation_rate_pct": 3.488126514351411
   },
   "economics": {
-    "sol_price_usd": 59.88,
-    "sol_24h_change_pct": -2.1484052117646555,
-    "sol_market_cap_usd": 35746583809.936165
+    "sol_price_usd": 60.12,
+    "sol_24h_change_pct": -1.2349290475632513,
+    "sol_market_cap_usd": 35889583960.42812
   },
   "growth": {
     "tokenized_assets_note": "Tokenized equities volume is intentionally left source-pluggable; no reliable keyless canonical endpoint is assumed.",
@@ -177,7 +177,7 @@
       "level": "critical",
       "metric": "delinquent_pct",
       "message": "Validator delinquency is elevated",
-      "value": 8.225108225108226
+      "value": 8.080808080808081
     }
   ]
 }\n
